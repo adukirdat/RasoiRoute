@@ -1,0 +1,102 @@
+Create a clean and modern mobile app UI prototype for a startup called "RasoiRoute" using React Native with Expo.
+
+The app helps students find nearby mess, tiffin, and homemade food services.
+
+Requirements:
+
+* Use React Native with Expo
+* Functional components only
+* Use basic styling with StyleSheet (no heavy libraries)
+* Keep UI clean, minimal, and mobile-friendly
+* Use dummy data (no backend required)
+
+Design Style:
+
+* Simple and clean like Google Maps
+* Slight modern touch like Zomato
+* Light theme with white background
+* Primary colors: orange (#FF7A00), green (#2ECC71), gray tones
+* Rounded cards and soft shadows
+
+---
+
+Screens to implement:
+
+1. Home Screen:
+
+* Header showing location "Pune"
+* Search bar ("Search mess or food")
+* Category buttons:
+
+  * Mess / Tiffin
+  * Daily Food
+  * AI Planner
+* Floating button to open Map screen
+* Horizontal scroll showing "Top Rated Mess"
+* Each card shows:
+
+  * Name
+  * Rating
+  * Price
+  * Food type
+
+2. Map Screen (UI only, no real map required):
+
+* Placeholder view representing map
+* Show mock pins (use small circular markers)
+* Bottom sheet panel:
+
+  * Selected mess preview (name, rating, price)
+* Floating filter button
+
+3. Mess Detail Screen:
+
+* Image placeholder at top
+* Mess name, rating, price
+* Weekly menu section (static text)
+* Reviews section with tags (Taste, Hygiene, Quantity)
+* Availability indicator (Available / Busy / Full)
+* Subscription plans (Monthly / Weekly buttons)
+
+4. Filter Screen:
+
+* Price range slider (mock UI)
+* Veg / Non-veg toggle buttons
+* Distance options
+* Rating filter
+
+5. AI Planner Screen:
+
+* Input field ("Enter budget, location, preference")
+* Button "Generate Plan"
+* Show 2–3 dummy suggestions with explanation
+
+---
+
+Navigation:
+
+* Use React Navigation (stack navigation)
+* Include navigation between all screens
+
+---
+
+Component Guidelines:
+
+* Create reusable components:
+
+  * FoodCard
+  * CategoryButton
+  * ReviewTag
+* Keep code modular and clean
+* Use ScrollView and FlatList where needed
+
+---
+
+Extra:
+
+* Add basic icons using vector icons if available
+* Keep layout responsive for mobile screens
+* Focus on usability, not animations
+
+Goal:
+Build a working UI prototype that looks like a real app and can be expanded later into a full product.

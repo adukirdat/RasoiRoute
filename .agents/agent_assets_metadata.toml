@@ -1,0 +1,8 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "LhzjdOVOg9lrr7Bdbq3M9"
+uri = "file://artifacts/rasoiroute/assets/images/icon.png"
+type = "image"
+title = "rasoiroute app icon"
